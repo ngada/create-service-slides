@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "create-service-slides"
+version = "0.1.0"
+description = "Production-grade ADK-Python multi-agent system with a conversational Web Chatbot UI for generating church worship Google Slides from weekly Order of Service .docx files."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=1.18.0,<3.0.0",
+    "google-genai>=1.15.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.9",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.3",
+    "python-pptx>=1.0.2",
+    "sqlalchemy>=2.0.30",
+    "aiosqlite>=0.20.0",
+    "opentelemetry-api>=1.25.0",
+    "opentelemetry-sdk>=1.25.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.25.0",
+    "google-api-python-client>=2.140.0",
+    "google-auth>=2.32.0",
+    "google-auth-oauthlib>=1.2.1",
+    "google-cloud-secret-manager>=2.20.0",
+    "google-cloud-dlp>=3.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pytest-asyncio>=0.23.7",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+create-service-slides-web = "create_service_slides.web.app:run_server"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "evals", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "B"]
+ignore = ["E501"]

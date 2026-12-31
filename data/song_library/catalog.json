@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Holy, Holy, Holy",
+    "codes": ["R&S 34", "RS 34"],
+    "stanzas": [
+      [
+        "Holy, holy, holy! Lord God Almighty!",
+        "Early in the morning our song shall rise to thee;",
+        "Holy, holy, holy! Merciful and mighty!",
+        "God in three persons, blessed Trinity!"
+      ],
+      [
+        "Holy, holy, holy! All the saints adore thee,",
+        "Casting down their golden crowns around the glassy sea;",
+        "Cherubim and seraphim falling down before thee,",
+        "Which wert, and art, and evermore shalt be."
+      ]
+    ]
+  },
+  {
+    "title": "Immortal, Invisible, God Only Wise",
+    "codes": ["R&S 67", "RS 67"],
+    "stanzas": [
+      [
+        "Immortal, invisible, God only wise,",
+        "In light inaccessible hid from our eyes,",
+        "Most blessed, most glorious, the Ancient of Days,",
+        "Almighty, victorious, thy great name we praise."
+      ],
+      [
+        "Unresting, unhasting, and silent as light,",
+        "Nor wanting, nor wasting, thou rulest in might;",
+        "Thy justice like mountains high soaring above",
+        "Thy clouds which are fountains of goodness and love."
+      ]
+    ]
+  },
+  {
+    "title": "O Come, O Come, Emmanuel",
+    "codes": ["R&S 126", "RS 126"],
+    "stanzas": [
+      [
+        "O come, O come, Emmanuel,",
+        "And ransom captive Israel,",
+        "That mourns in lonely exile here,",
+        "Until the Son of God appear."
+      ],
+      [
+        "Rejoice! Rejoice! Emmanuel",
+        "Shall come to thee, O Israel."
+      ]
+    ]
+  }
+]

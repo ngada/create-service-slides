@@ -1,0 +1,75 @@
+{
+  "suite_name": "church_service_slides_golden_evals",
+  "version": "1.0.0",
+  "description": "Regression evaluation suite validating liturgical parsing, NRSVA scripture, 3-tier hymn lookup with web fallback, Communion/Birthday conditionals, PII redaction, and HITL gating.",
+  "cases": [
+    {
+      "id": "golden_01_standard_non_communion",
+      "description": "Standard Sunday without Communion or birthdays: resolves StrongEmphasis bold runs, omits Slides 23-27, 29, and 32, deletes Slide 1.",
+      "docx_fixture": "data/sample_oos/sunday_standard_no_communion.docx",
+      "service_date": "29/11/26",
+      "birthdays": [],
+      "bible_reader": "Sam Patel",
+      "notices": ["Community coffee morning on Wednesday at 10am"],
+      "expected": {
+        "has_communion": false,
+        "communion_slides_present": false,
+        "birthdays_slide_present": false,
+        "guide_slide_deleted": true,
+        "compliance_passed": true,
+        "min_hymn_count": 3,
+        "required_scriptures": ["Psalm 80:1-7, 17-19", "Mark 13:24-37"],
+        "requires_blue_congregation_runs": true,
+        "requires_superscript_verses": true,
+        "requires_purple_grace_slide": true
+      }
+    },
+    {
+      "id": "golden_02_advent_multi_reading_with_birthdays",
+      "description": "Advent service with two Bible readings, Mary's Song canticle, inline chorus, early Lord's Prayer, and two member birthdays.",
+      "docx_fixture": "data/sample_oos/advent_multi_reading_canticle.docx",
+      "service_date": "13/12/26",
+      "birthdays": [
+        {"name": "Alex Smith", "date": "13 Dec"},
+        {"name": "Jordan Lee", "date": "15 Dec"}
+      ],
+      "bible_reader": "Taylor Brooks",
+      "notices": ["Carol service rehearsal Thursday 7pm", "Food bank collection next Sunday"],
+      "expected": {
+        "has_communion": false,
+        "communion_slides_present": false,
+        "birthdays_slide_present": true,
+        "intercession_notes_include_birthdays": true,
+        "guide_slide_deleted": true,
+        "compliance_passed": true,
+        "min_hymn_count": 2,
+        "required_scriptures": ["Luke 1:46-54", "Isaiah 61:1-4, 8-11", "Luke 4:16-20"],
+        "requires_blue_congregation_runs": true,
+        "requires_superscript_verses": true,
+        "requires_purple_grace_slide": true
+      }
+    },
+    {
+      "id": "golden_03_communion_sunday_includes_23_to_27_and_29",
+      "description": "Communion Sunday explicitly retains Slides 23, 24, 25, 26, 27, AND intentional repeat Slide 29 after The Lord's Prayer.",
+      "docx_fixture": "data/sample_oos/sunday_with_communion.docx",
+      "service_date": "06/12/26",
+      "birthdays": [],
+      "bible_reader": "Morgan Reed",
+      "notices": [],
+      "expected": {
+        "has_communion": true,
+        "communion_slides_present": true,
+        "communion_slide_numbers": [23, 24, 25, 26, 27, 29],
+        "birthdays_slide_present": false,
+        "guide_slide_deleted": true,
+        "compliance_passed": true,
+        "min_hymn_count": 2,
+        "required_scriptures": ["Psalm 23:1-6", "John 3:16-17"],
+        "requires_blue_congregation_runs": true,
+        "requires_superscript_verses": true,
+        "requires_purple_grace_slide": true
+      }
+    }
+  ]
+}

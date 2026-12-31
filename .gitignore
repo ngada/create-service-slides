@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local application runtime state, credentials, and real church files (NEVER commit)
+.local_state/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+real_church_*
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+

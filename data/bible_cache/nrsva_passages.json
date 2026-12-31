@@ -1,0 +1,61 @@
+{
+  "Psalm 80:1-7, 17-19": [
+    {"verse_number": "1", "text": "Give ear, O Shepherd of Israel, you who lead Joseph like a flock! You who are enthroned upon the cherubim, shine forth"},
+    {"verse_number": "2", "text": "before Ephraim and Benjamin and Manasseh. Stir up your might, and come to save us!"},
+    {"verse_number": "3", "text": "Restore us, O God; let your face shine, that we may be saved."},
+    {"verse_number": "4", "text": "O LORD God of hosts, how long will you be angry with your people's prayers?"},
+    {"verse_number": "5", "text": "You have fed them with the bread of tears, and given them tears to drink in full measure."},
+    {"verse_number": "6", "text": "You make us the scorn of our neighbours; our enemies laugh among themselves."},
+    {"verse_number": "7", "text": "Restore us, O God of hosts; let your face shine, that we may be saved."},
+    {"verse_number": "17", "text": "But let your hand be upon the one at your right hand, the one whom you made strong for yourself."},
+    {"verse_number": "18", "text": "Then we will never turn back from you; give us life, and we will call on your name."},
+    {"verse_number": "19", "text": "Restore us, O LORD God of hosts; let your face shine, that we may be saved."}
+  ],
+  "Mark 13:24-37": [
+    {"verse_number": "24", "text": "But in those days, after that suffering, the sun will be darkened, and the moon will not give its light,"},
+    {"verse_number": "25", "text": "and the stars will be falling from heaven, and the powers in the heavens will be shaken."},
+    {"verse_number": "26", "text": "Then they will see the Son of Man coming in clouds with great power and glory."},
+    {"verse_number": "27", "text": "Then he will send out the angels, and gather his elect from the four winds, from the ends of the earth to the ends of heaven."},
+    {"verse_number": "32", "text": "But about that day or hour no one knows, neither the angels in heaven, nor the Son, but only the Father."},
+    {"verse_number": "33", "text": "Beware, keep alert; for you do not know when the time will come."},
+    {"verse_number": "37", "text": "And what I say to you I say to all: Keep awake."}
+  ],
+  "Luke 1:46-54": [
+    {"verse_number": "46", "text": "And Mary said, 'My soul magnifies the Lord,"},
+    {"verse_number": "47", "text": "and my spirit rejoices in God my Saviour,"},
+    {"verse_number": "48", "text": "for he has looked with favour on the lowliness of his servant. Surely, from now on all generations will call me blessed;"},
+    {"verse_number": "49", "text": "for the Mighty One has done great things for me, and holy is his name."},
+    {"verse_number": "50", "text": "His mercy is for those who fear him from generation to generation."},
+    {"verse_number": "51", "text": "He has shown strength with his arm; he has scattered the proud in the thoughts of their hearts."},
+    {"verse_number": "52", "text": "He has brought down the powerful from their thrones, and lifted up the lowly;"},
+    {"verse_number": "53", "text": "he has filled the hungry with good things, and sent the rich away empty."},
+    {"verse_number": "54", "text": "He has helped his servant Israel, in remembrance of his mercy.'"}
+  ],
+  "Isaiah 61:1-4, 8-11": [
+    {"verse_number": "1", "text": "The spirit of the Lord GOD is upon me, because the LORD has anointed me; he has sent me to bring good news to the oppressed, to bind up the broken-hearted, to proclaim liberty to the captives, and release to the prisoners;"},
+    {"verse_number": "2", "text": "to proclaim the year of the LORD's favour, and the day of vengeance of our God; to comfort all who mourn;"},
+    {"verse_number": "3", "text": "to provide for those who mourn in Zion — to give them a garland instead of ashes, the oil of gladness instead of mourning."},
+    {"verse_number": "4", "text": "They shall build up the ancient ruins, they shall raise up the former devastations; they shall repair the ruined cities."},
+    {"verse_number": "8", "text": "For I the LORD love justice, I hate robbery and wrongdoing; I will faithfully give them their recompense."},
+    {"verse_number": "11", "text": "For as the earth brings forth its shoots, so the Lord GOD will cause righteousness and praise to spring up before all the nations."}
+  ],
+  "Luke 4:16-20": [
+    {"verse_number": "16", "text": "When he came to Nazareth, where he had been brought up, he went to the synagogue on the sabbath day, as was his custom. He stood up to read,"},
+    {"verse_number": "17", "text": "and the scroll of the prophet Isaiah was given to him. He unrolled the scroll and found the place where it was written:"},
+    {"verse_number": "18", "text": "'The Spirit of the Lord is upon me, because he has anointed me to bring good news to the poor. He has sent me to proclaim release to the captives and recovery of sight to the blind, to let the oppressed go free,"},
+    {"verse_number": "19", "text": "to proclaim the year of the Lord's favour.'"},
+    {"verse_number": "20", "text": "And he rolled up the scroll, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fixed on him."}
+  ],
+  "Psalm 23:1-6": [
+    {"verse_number": "1", "text": "The LORD is my shepherd, I shall not want."},
+    {"verse_number": "2", "text": "He makes me lie down in green pastures; he leads me beside still waters;"},
+    {"verse_number": "3", "text": "he restores my soul. He leads me in right paths for his name's sake."},
+    {"verse_number": "4", "text": "Even though I walk through the darkest valley, I fear no evil; for you are with me; your rod and your staff — they comfort me."},
+    {"verse_number": "5", "text": "You prepare a table before me in the presence of my enemies; you anoint my head with oil; my cup overflows."},
+    {"verse_number": "6", "text": "Surely goodness and mercy shall follow me all the days of my life, and I shall dwell in the house of the LORD my whole life long."}
+  ],
+  "John 3:16-17": [
+    {"verse_number": "16", "text": "For God so loved the world that he gave his only Son, so that everyone who believes in him may not perish but may have eternal life."},
+    {"verse_number": "17", "text": "Indeed, God did not send the Son into the world to condemn the world, but in order that the world might be saved through him."}
+  ]
+}

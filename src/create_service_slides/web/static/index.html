@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Church Service Slide Builder</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Service Slides Assistant</h1>
+        <p class="subtitle">ADK-Python · Google Slides · NRSVA</p>
+      </div>
+
+      <section class="panel">
+        <h2>Weekly Checklist</h2>
+        <ul id="checklist" class="checklist">
+          <li id="chk-oos"><span class="dot"></span>Order of Service (.docx)</li>
+          <li id="chk-date"><span class="dot"></span>Service Date</li>
+          <li id="chk-birthdays"><span class="dot"></span>Birthdays (optional)</li>
+          <li id="chk-reader"><span class="dot"></span>Bible Reader (optional)</li>
+          <li id="chk-notices"><span class="dot"></span>Weekly Notices (optional)</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Try a Synthetic Sample</h2>
+        <p class="hint">Test the full pipeline with zero private church files:</p>
+        <div class="sample-buttons">
+          <button type="button" class="btn-secondary" data-sample="sunday_standard_no_communion.docx">Standard Sunday</button>
+          <button type="button" class="btn-secondary" data-sample="advent_multi_reading_canticle.docx">Advent Multi-Reading</button>
+          <button type="button" class="btn-secondary" data-sample="sunday_with_communion.docx">Communion Sunday</button>
+        </div>
+      </section>
+
+      <section class="panel rules-note">
+        <h2>Active Template Rules</h2>
+        <ul>
+          <li>Arial ≥ 36 pt (target 40 pt)</li>
+          <li>Host: Black · Congregation: Blue Bold</li>
+          <li>BibleGateway NRSVA (superscript verses)</li>
+          <li>Communion Slides 23–27 &amp; 29 conditional</li>
+          <li>Output: Google Slides in My Drive root</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main class="chat-pane">
+      <header class="chat-header">
+        <div>
+          <strong>Worship Deck Chatbot</strong>
+          <span id="session-badge" class="badge">Connecting…</span>
+          <span id="mode-badge" class="badge">Mode: checking…</span>
+        </div>
+        <button id="new-chat-btn" type="button" class="btn-ghost">New Session</button>
+      </header>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <form id="chat-form" class="composer">
+        <label class="upload-btn" title="Upload Order of Service (.docx)">
+          <input id="docx-input" type="file" accept=".docx" hidden />
+          <span>📎 Upload .docx</span>
+        </label>
+        <input
+          id="message-input"
+          type="text"
+          placeholder="Type service date, birthdays, Bible reader, notices…"
+          autocomplete="off"
+        />
+        <button type="submit" class="btn-primary">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

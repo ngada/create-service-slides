@@ -1,0 +1,94 @@
+{
+  "eval_set_id": "create_service_slides_evalset",
+  "name": "Church Service Slide Builder ADK EvalSet",
+  "description": "ADK evaluation set for `adk eval` verifying chatbot greeting, NRSVA scripture tool calls, Communion conditionals, and HITL confirmation pause.",
+  "eval_cases": [
+    {
+      "eval_id": "case_01_proactive_greeting",
+      "conversation": [
+        {
+          "invocation_id": "inv_001",
+          "user_content": {
+            "parts": [{"text": "Hi, I need to prepare Sunday's church slides."}],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hello! I'm here to help you build the slides for your church service. Can you provide the Order of Service (.docx), date of the service, any birthdays to be included, Bible reader if you know already, and any notices?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "create_service_slides",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "case_02_non_communion_pipeline",
+      "conversation": [
+        {
+          "invocation_id": "inv_002",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Build slides from data/sample_oos/sunday_standard_no_communion.docx for 29/11/26, no birthdays, Bible reader Sam Patel."
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Ready to create Google Slides presentation '[Worship] 29/11/26' in your My Drive home directory. Holy Communion slides (23-27 & 29): OMITTED. Birthdays: OMITTED. Please confirm to proceed."
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "parse_order_of_service_docx",
+                "args": {"docx_path": "data/sample_oos/sunday_standard_no_communion.docx"}
+              },
+              {
+                "name": "fetch_biblegateway_nrsva_passage",
+                "args": {"reference": "Psalm 80:1-7, 17-19", "version": "NRSVA"}
+              },
+              {
+                "name": "fetch_biblegateway_nrsva_passage",
+                "args": {"reference": "Mark 13:24-37", "version": "NRSVA"}
+              },
+              {
+                "name": "validate_slide_deck_compliance",
+                "args": {}
+              },
+              {
+                "name": "compile_google_slides_batch_requests",
+                "args": {}
+              },
+              {
+                "name": "create_worship_google_slides_deck",
+                "args": {"human_approved": false}
+              }
+            ],
+            "intermediate_responses": []
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "create_service_slides",
+        "user_id": "eval_user",
+        "state": {}
+      }
+    }
+  ]
+}
